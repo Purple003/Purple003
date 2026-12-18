@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Purple - Education Engineering, Full-Stack and Games" width="100%"/>
+<img src="banner.svg" alt="Purple - Education Engineering, Full-Stack and Games" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=20&duration=2800&pause=900&color=C084FC&center=true&vCenter=true&width=700&lines=I+design+digital+learning+that+works.;Full-stack+dev+with+a+teacher%27s+mindset.;Serious+games%2C+AI+and+XR+for+education.;Master+graduate.+Open+to+new+quests." alt="Typing animation"/>
 
@@ -16,7 +16,7 @@
 
 ## Player Card
 
-<img src="assets/player-card.svg" alt="Player card: quest log and skill tree" width="100%"/>
+<img src="player-card.svg" alt="Player card: quest log and skill tree" width="100%"/>
 
 ---
 
