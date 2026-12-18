@@ -1,198 +1,96 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=1a0033&height=20&section=header" width="100%"/>
+<img src="assets/banner.svg" alt="Purple - Education Engineering, Full-Stack and Games" width="100%"/>
 
-<!-- PIXEL TITLE -->
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=26&pause=2000&color=CC66FF&center=true&vCenter=true&width=700&height=80&lines=%E2%96%88+AYA.EXE+%E2%96%88" />
+<img src="https://readme-typing-svg.demolab.com?font=Courier+Prime&weight=700&size=20&duration=2800&pause=900&color=C084FC&center=true&vCenter=true&width=700&lines=I+design+digital+learning+that+works.;Full-stack+dev+with+a+teacher%27s+mindset.;Serious+games%2C+AI+and+XR+for+education.;Master+graduate.+Open+to+new+quests." alt="Typing animation"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=11&pause=1000&color=9933CC&center=true&vCenter=true&width=700&lines=LOADING+PLAYER+DATA...;SYSTEM+BOOT+OK+%E2%96%88;AI+ENGINE%3A+ONLINE;GAME+ENGINE%3A+ONLINE;XR+MODULE%3A+TRAINING...;READY+TO+DEPLOY" />
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=1a0033&height=8" width="100%"/>
-
-</div>
-
-```
-╔══════════════════════════════════════════════════════════════╗
-║                    ░ PLAYER CARD ░                          ║
-╠══════════════════════════════════════════════════════════════╣
-║  NAME   : AYA ARROCHE                                       ║
-║  CLASS  : AI Engineer × Game Developer                      ║
-║  GUILD  : UCA–ENS Marrakech  [ Master's — Final Year ]      ║
-║  REGION : Marrakech, Morocco  🇲🇦                            ║
-║  STATUS : ▶ ACTIVE  — Thesis defense incoming  [ Jun 2026 ] ║
-╠══════════════════════════════════════════════════════════════╣
-║  HP  ██████████████████░░  [ Caffeinated & Deploying ]      ║
-║  MP  █████████████████████  [ LLM tokens: unlimited ]       ║
-║  XP  ████████████████░░░░  [ Leveling up — send offers ]    ║
-╚══════════════════════════════════════════════════════════════╝
-```
-
----
-
-<div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=10&pause=800&color=7700CC&center=true&vCenter=true&width=600&lines=%E2%96%91%E2%96%92%E2%96%93+LOADING+QUEST+LOG...+%E2%96%93%E2%96%92%E2%96%91" />
-</div>
-
-## `📜 ACTIVE QUEST — [PFE] EduForge`
-
-```
-┌─────────────────────────────────────────────────────────────┐
-│  QUEST TYPE  : Boss Fight (Thesis)                          │
-│  OBJECTIVE   : Ship adaptive AI serious game before June    │
-│  DIFFICULTY  : ██████████ NIGHTMARE                         │
-└─────────────────────────────────────────────────────────────┘
-
-  ┌──────────┐    ┌──────────┐    ┌────────────┐    ┌───────┐
-  │  UNITY   │───▶│ FASTAPI  │───▶│  LLAMA-3.1 │───▶│  LRS  │
-  │  2D / C# │    │ REST+WS  │    │  LANGCHAIN │    │  xAPI │
-  └──────────┘    └──────────┘    └────────────┘    └───────┘
-        │                               │
-        ▼                               ▼
-  ┌──────────┐                  ┌──────────────┐
-  │MEDIAPIPE │                  │  POSTGRESQL  │
-  │ EMOTION  │                  │  9 TABLES    │
-  │DETECTION │                  │  SCHEMA      │
-  └──────────┘                  └──────────────┘
-
-  ➤ Detects: BORED / STRESSED / IN FLOW  →  adapts difficulty
-  ➤ LLM generates questions on the fly. No static quiz banks.
-```
-
----
-
-## `🗂️ COMPLETED QUESTS`
-
-```
-[✔] Directeur de Jeu — LLM Game Master
-    Unity · C# · Python · LLM
-    ▸ AI that generates narrative events in real time
-    ▸ Dynamic story branches, no scripted paths
-    ────────────────────────────────────────────────
-
-[✔] Urban Simulation — AI Digital Twin
-    Python · Flask · scikit-learn · Data Viz
-    ▸ ML-powered city simulation
-    ▸ Real-time env data · monitoring dashboards
-    ────────────────────────────────────────────────
-
-[✔] Microservices + DevOps Pipeline
-    Java · Spring Boot · Docker · Jenkins · RabbitMQ
-    ▸ Full async architecture + CI/CD pipeline
-    ▸ SonarQube quality gates · GitHub Actions
-    ────────────────────────────────────────────────
-
-[✔] Android Apps — GPS & PizzaRecipes
-    Java · Android Studio · Google Maps SDK
-    ▸ Real-time GPS tracking + REST API
-    ▸ Clean DAO/MVC architecture
-    ────────────────────────────────────────────────
-
-[✔] Pixel Zombie Game
-    Java · 2D · Custom game loop
-    ▸ 3 levels · sprite rendering · collision
-    ▸ Built for the love of it 💜
-    ────────────────────────────────────────────────
-
-[⏳] VR/AR Educational Platform
-    Unity · Vuforia · C#
-    ▸ STEM scenes: geometry, anatomy, animals
-    ▸ Status: EXPLORER MODE — still leveling XR
-```
-
----
-
-## `⚔️ SKILL TREE`
-
-```
-╔═══════════════════════ SKILL TREE ═════════════════════════╗
-║                                                            ║
-║  AI & LLM                                                  ║
-║  LLaMA / LangChain  ██████████████████░░  Lv 9            ║
-║  FastAPI / Python   █████████████████░░░  Lv 8            ║
-║  MediaPipe / CV     ████████████░░░░░░░░  Lv 6            ║
-║  scikit-learn       ████████████░░░░░░░░  Lv 6            ║
-║                                                            ║
-║  GAME DEV                                                  ║
-║  Unity / C#         ███████████████░░░░░  Lv 8            ║
-║  Game Design        ████████████░░░░░░░░  Lv 6            ║
-║  XR / AR / VR       ████████░░░░░░░░░░░░  Lv 4 ⬆ GROWING ║
-║                                                            ║
-║  BACKEND                                                   ║
-║  Spring Boot        ████████████████░░░░  Lv 8            ║
-║  Microservices      ███████████████░░░░░  Lv 7            ║
-║  Docker / CI-CD     ████████████████░░░░  Lv 8            ║
-║                                                            ║
-║  FRONTEND & MOBILE                                         ║
-║  React / TypeScript ████████████████░░░░  Lv 8            ║
-║  Android Java       ████████████████░░░░  Lv 8            ║
-║  React Native       ████████████░░░░░░░░  Lv 6            ║
-║                                                            ║
-╚════════════════════════════════════════════════════════════╝
-```
-
----
-
-## `📦 INVENTORY`
-
-```
-  ┌──────┐  ┌──────┐  ┌──────┐  ┌──────┐  ┌──────┐
-  │  🐍  │  │  ⚡  │  │  🎮  │  │  ☕  │  │  🐋  │
-  │  PY  │  │  JS  │  │  C#  │  │  JV  │  │  DKR │
-  └──────┘  └──────┘  └──────┘  └──────┘  └──────┘
-  ┌──────┐  ┌──────┐  ┌──────┐  ┌──────┐  ┌──────┐
-  │  ⚛️  │  │  🐘  │  │  🐇  │  │  🔧  │  │  🕶️  │
-  │REACT │  │  PG  │  │  MQ  │  │  GIT │  │  XR  │
-  └──────┘  └──────┘  └──────┘  └──────┘  └──────┘
-```
-
----
-
-## `📊 GAME STATS`
-
-<div align="center">
-
-<img height="155" src="https://github-readme-stats.vercel.app/api?username=Purple003&show_icons=true&hide_border=true&bg_color=1a0033&title_color=CC66FF&icon_color=9933CC&text_color=bf80ff&ring_color=7700CC&count_private=true" />
-<img height="155" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Purple003&layout=compact&hide_border=true&bg_color=1a0033&title_color=CC66FF&text_color=bf80ff&langs_count=8" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Purple003&hide_border=true&background=1a0033&stroke=7700CC&ring=CC66FF&fire=9933CC&currStreakLabel=CC66FF&sideLabels=bf80ff&dates=7700CC&currStreakNum=ffffff&sideNums=ffffff" />
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-aya--arroche.vercel.app-7c3aed?style=for-the-badge&logo=vercel&logoColor=white)](https://aya-arroche.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-aya--arroche-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aya-arroche)
+[![Email](https://img.shields.io/badge/EMAIL-arrocheaya%40gmail.com-c084fc?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arrocheaya@gmail.com)
 
 </div>
 
 ---
 
-## `🌐 LANGUAGE PACK`
+## Player Card
 
-```
-  Arabic   ████████████████████  NATIVE
-  French   ████████████████░░░░  B2
-  English  ███████████████████░  C1
-```
+<img src="assets/player-card.svg" alt="Player card: quest log and skill tree" width="100%"/>
 
 ---
 
-## `📡 COMMUNICATION CHANNELS`
+## About me
 
-```
-  ┌─────────────────────────────────────────────────────────┐
-  │  📧  arrocheaya@gmail.com                               │
-  │  💼  linkedin.com/in/aya-arroche-215a712b0/             │
-  │  🌐  portfolio-purple003s-projects.vercel.app           │
-  └─────────────────────────────────────────────────────────┘
-```
+I'm **Aya**, known as **Purple**, a graduate of the **Master MDSIE (Option TEE, Emerging Technologies in Education)** at Cadi Ayyad University, Morocco.
+
+My profile has two sides that I keep together on purpose: I'm an **education engineer** who understands how people learn, and a **full-stack developer** who can build the product. That mix is what lets me turn a learning goal into a working platform.
+
+## What I do
+
+**Engineering education and educational development**
+Designing digital learning experiences: learning paths, adaptive content, serious games and simulations, and tools that help teachers and learners.
+
+**Full-stack development**
+Building complete applications, from the interface to the API and the database, with React, Spring Boot, FastAPI and Android, shipped with Docker and CI tools.
+
+**Games, AI and XR for learning**
+Unity and C# for games and simulations, LangChain and computer vision for AI features, and immersive tech to make learning memorable.
+
+Languages: Arabic (native), French (professional), English (professional).
 
 ---
+
+## Inventory
+
+**Education and Games**
+
+![Unity](https://img.shields.io/badge/Unity-1a0b2e?style=for-the-badge&logo=unity&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512bd4?style=for-the-badge&logo=csharp&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097a7?style=for-the-badge&logo=google&logoColor=white)
+
+**Full-Stack**
+
+![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61dafb)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6db33f?style=for-the-badge&logo=springboot&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ed8b00?style=for-the-badge&logo=openjdk&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3ddc84?style=for-the-badge&logo=android&logoColor=white)
+
+**AI and DevOps**
+
+![Python](https://img.shields.io/badge/Python-3776ab?style=for-the-badge&logo=python&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1c3c3c?style=for-the-badge&logo=langchain&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ed?style=for-the-badge&logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-d24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![SonarQube](https://img.shields.io/badge/SonarQube-4e9bcd?style=for-the-badge&logo=sonarqubeserver&logoColor=white)
+
+---
+
+## Featured projects
+
+| Project | What it is |
+|---|---|
+| **EduForge** | My capstone (PFE): an adaptive serious game platform that adjusts learning to the player. |
+| **StatLabAI** | Team project combining AI and statistics learning. |
+| **Kokoro Games** | Game developer internship: educational and training simulations, plus card game systems. |
+| **Screwed Awake** | Game jam project made with friends. |
+
+More in my portfolio: **[aya-arroche.vercel.app](https://aya-arroche.vercel.app)**
+
+---
+
+## Quest log
+
+- [x] Licence in Computer Science, Cadi Ayyad University (2021 to 2024)
+- [x] Master MDSIE, Option TEE, Cadi Ayyad University (2024 to 2026)
+- [x] Game Developer Internship, Kokoro Games (2026)
+- [ ] **Current quest:** a role in educational engineering, full-stack development or games for learning
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=10&pause=1500&color=7700CC&center=true&vCenter=true&width=700&lines=Open+to+internships+%E2%80%94+AI+%2F+Game+Dev+%2F+XR;Remote+%7C+Europe+%7C+Gulf+%7C+Morocco;%E2%96%88+BUILD+THINGS+THAT+MOVE+%E2%96%88" />
+<br/>
 
-```
-░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
-░  💜  GAME STATUS : CONTINUOUS LEARNING                   ░
-░  ⚡  NEXT LEVEL  : SHIPPED TO PRODUCTION                 ░
-░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
-```
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=1a0033&height=20&section=footer" width="100%"/>
+*Insert coin to collaborate.*
 
 </div>
